@@ -1,11 +1,15 @@
-# @atomicbotai/computer-use-mcp
+<img src="assets/logo.svg" alt="Eitny Computer Use MCP logo" width="112">
+
+# Eitny Computer Use MCP
+
+> A fork of [atomic-computeruse-mcp](https://github.com/AtomicBot-ai/atomic-computeruse-mcp), renamed and adapted for Eitny. The authors' copyright and licence stay as they are;
+> the atomic-computeruse-mcp team does not support this version. It uses the original library `@atomicbotai/computer-use` from npm.
 
 **Give your AI agent real eyes — not just blurry screenshots.**
 
 An MCP server that turns any MCP-compatible client into a desktop operator — with native OCR that actually reads what's on screen.
 
-[![npm](https://img.shields.io/npm/v/@atomicbotai/computer-use-mcp)](https://www.npmjs.com/package/@atomicbotai/computer-use-mcp)
-[![license](https://img.shields.io/npm/l/@atomicbotai/computer-use-mcp)](./LICENSE)
+![license](https://img.shields.io/badge/license-MIT-blue)
 ![node](https://img.shields.io/badge/node-%3E%3D22-brightgreen)
 
 ---
@@ -62,13 +66,13 @@ All processing is **local and offline**. No data leaves the machine.
 ### Run with npx (zero install)
 
 ```bash
-npx @atomicbotai/computer-use-mcp
+npx github:EitnyAi/EitnyComputerUse-MCP
 ```
 
 ### Or install globally
 
 ```bash
-npm install -g @atomicbotai/computer-use-mcp
+npm install -g github:EitnyAi/EitnyComputerUse-MCP
 computer-use-mcp
 ```
 
@@ -81,7 +85,7 @@ Add the following to your MCP client's config file (Claude Desktop, Cursor, Wind
   "mcpServers": {
     "computer-use": {
       "command": "npx",
-      "args": ["@atomicbotai/computer-use-mcp"],
+      "args": ["github:EitnyAi/EitnyComputerUse-MCP"],
       "env": {
         "COMPUTER_USE_OVERLAY_ENABLED": "1",
         "COMPUTER_USE_OVERLAY_LABEL": "AI Agent"
@@ -124,10 +128,10 @@ All configuration via environment variables:
 |----------|---------|-------------|
 | `COMPUTER_USE_OVERLAY_ENABLED` | `1` | Set to `0` to disable the "agent active" overlay |
 | `COMPUTER_USE_OVERLAY_COLOR` | `00BFFF` | Overlay color (hex without `#`) |
-| `COMPUTER_USE_OVERLAY_LABEL` | `Atomic bot` | Text shown on the overlay |
+| `COMPUTER_USE_OVERLAY_LABEL` | `Eitny` | Text shown on the overlay |
 | `COMPUTER_USE_DEBUG_ARTIFACTS` | `0` | Set to `1` to save screenshots, OCR, and results per action |
 | `COMPUTER_USE_DEBUG_DIR` | `./computer-use-debug` | Directory for debug output |
-| `COMPUTER_USE_LOCK_DIR` | `~/.atomic-computeruse` | Directory for session lock file |
+| `COMPUTER_USE_LOCK_DIR` | `~/.eitny-computeruse` | Directory for session lock file |
 
 ## Safety features
 
@@ -139,7 +143,7 @@ All configuration via environment variables:
 ## Programmatic usage
 
 ```typescript
-import { createServer } from "@atomicbotai/computer-use-mcp";
+import { createServer } from "@eitnyai/computer-use-mcp";
 
 const server = createServer();
 // Connect your own MCP transport
